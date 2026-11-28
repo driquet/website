@@ -20,6 +20,6 @@ Off work, I'm a proud father of two living near Lille, France. I play disc golf 
 
 Opinions on this site are my own, not my employer's.
 
-Questions, collaboration ideas, or just want to say hello? [Reach out](mailto:d.riquet@gmail.com).
+Questions, collaboration ideas, or just want to say hello? [Reach out](mailto:damien@driquet.info).
 
 The full details of my background are in my [CV]({{< relref "cv" >}}).

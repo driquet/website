@@ -34,7 +34,7 @@ weight = 30
 identifier = "mail"
 pre = "envelope"
 title = "Email"
-url = "mailto:d.riquet@gmail.com"
+url = "mailto:damien@driquet.info"
 weight = 40
 
 # -- Footer Menu --

@@ -19,7 +19,7 @@ image = "img/profile.webp"
 headline = "Turning NLP research into email protection that runs at scale, and supervising the PhDs behind it.<br>Lead Research Engineer at Hornetsecurity, a Proofpoint company · AI SIG lead at M3AAWG."
 bio = "Turning NLP research into email protection that runs at scale, and supervising the PhDs behind it.<br>Lead Research Engineer at Hornetsecurity, a Proofpoint company · AI SIG lead at M3AAWG."
 links = [
-    { envelope = "mailto:d.riquet@gmail.com" },
+    { envelope = "mailto:damien@driquet.info" },
     { graduation-cap = "https://scholar.google.com/citations?user=1Cymf7kAAAAJ&hl=en" },
     { orcid = "https://orcid.org/0009-0004-9835-9878" },
     { linkedin = "https://linkedin.com/in/damien-riquet" },
