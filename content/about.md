@@ -22,4 +22,4 @@ Opinions on this site are my own, not my employer's.
 
 Questions, collaboration ideas, or just want to say hello? [Reach out](mailto:damien@driquet.info).
 
-The full details of my background are in my [CV]({{< relref "cv" >}}).
+The full details of my background are in my [CV](/resume.pdf).
