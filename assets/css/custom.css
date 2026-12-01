@@ -279,3 +279,7 @@ header .max-w-7xl > *,
 .prose .chroma .lntable { width: 100%; margin-left: 0; margin-right: 0; }
 .prose .chroma .lntable td:last-child { width: 100%; }
 @media (max-width: 768px) { .prose .highlight-wrapper, .prose .chart { width: 100%; } }
+
+/* Comic strips: a bit narrower than the column, full width on phones */
+.prose figure.comic { max-width: 80%; margin-inline: auto; }
+@media (max-width: 640px) { .prose figure.comic { max-width: 100%; } }

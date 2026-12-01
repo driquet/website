@@ -647,9 +647,7 @@ And when not to bother:
 
 ## What's next
 
-- **Fine-tune the teacher instead?** The same few dozen gold labels could go into the teacher's prompt, as examples, or into its weights: a better teacher, then a better student.
-- **Few labels, a frozen sentence encoder?** An embedding model with a logistic regression on top, or SetFit: the other way to use a few hundred labels, with no teacher at all.
-- **When the classes change.** A new category appears: edit the teacher's list of options, relabel, distill again? Or annotate a few examples, and run a second stage?
+- **The field guide.** The four posts on one page, and how I would start a new task today: [the next post](/classifying-text-locally-field-guide/).
 
 ## Related reading
 

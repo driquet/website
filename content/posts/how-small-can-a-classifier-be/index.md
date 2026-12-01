@@ -725,9 +725,6 @@ I didn't batch TF-IDF, already under a millisecond per text, or the decision mod
 ## What's next
 
 - **Distillation.** A decision model labels the training set, a small encoder learns from it: no labels from you, and the serving cost of a fine-tuned encoder. That's [the next post](/distilling-a-classifier/).
-- **A decision encoder, plus a few labels?** Amber needs none, and fine-tuning needs hundreds. Fine-tuning Amber itself on 10 to 100 labels per class could beat both.
-- **Fine-tune or optimize the prompt?** Same tasks: plain vs. GEPA-optimized prompt, base vs. LoRA weights.
-- **Few labels, a frozen sentence encoder?** A ready-made embedding model with a logistic regression on top, trained in seconds, or SetFit, which first fine-tunes it on pairs of examples.
 
 ## Related reading
 

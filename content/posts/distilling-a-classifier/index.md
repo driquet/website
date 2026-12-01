@@ -678,8 +678,7 @@ Same recipe, bigger scale, on another question: **how private is a text?**, from
 
 ## What's next
 
-- **A few gold labels on top?** Fine-tune the student, or a small teacher, on 10 to 100 gold labels per class after distillation. That's [the next post](/a-few-good-labels/).
-- **Fine-tune or optimize the prompt?** Plain vs. GEPA-optimized prompt, base vs. LoRA weights.
+- **A few gold labels on top?** Fine-tune the student on 10 to 100 gold labels per class after distillation. That's [the next post](/a-few-good-labels/).
 
 ## Related reading
 

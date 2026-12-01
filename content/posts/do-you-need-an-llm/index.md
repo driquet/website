@@ -663,12 +663,11 @@ As I said at the start, this is a weekend project. It was never meant to be pape
 - **Few-shot examples.** Each few-shot number comes from one random draw. Another draw, or another order, could move VAST and DynaSent by several points. I also didn't try picking the closest training examples for each text (retrieval), which usually works better.
 - **How I ran the LLMs.** The BF16 weights take about 8 GB; 4-bit weights would take about 2.5 GB. But scoring each label separately also makes latency and memory grow with the number of labels (10 to 11 GB with three labels, 18 GB with 151), and quantization doesn't change that part. Numbered labels read in a single token would matter more. Either way, I'd expect the encoder to stay far ahead.
 - **One seed, one prompt, no tuning.** A better prompt or learning rate could move some numbers by a point or two. On DynaSent, the prompts and the OneJev request are mine, not the index's.
-- **One LLM, not fine-tuned.** A single 4B model stands for "an LLM" here. The best index entrants (27B and 31B) give an idea of what a bigger one brings: 97.6 on CLINC, 84.2 on VAST. Fine-tuning one with LoRA is for a later post.
+- **One LLM, not fine-tuned.** A single 4B model stands for "an LLM" here. The best index entrants (27B and 31B) give an idea of what a bigger one brings: 97.6 on CLINC, 84.2 on VAST. I didn't fine-tune it either: a LoRA-tuned LLM might close part of the gap.
 
 ## What's next
 
-- **[How small can a classifier be?]({{< ref "/posts/how-small-can-a-classifier-be" >}})** The encoder side: from 17M to 150M parameters, how many labels each size needs, CPU or GPU. Quantization too, for the encoders and the 4B models alike, so the cost comparison is fair. And how they compare with ready-made models that need no labels or only a few (sentence embeddings with a logistic regression, SetFit).
-- **Fine-tune or optimize the prompt?** Same tasks: plain vs. GEPA-optimized prompt, base vs. LoRA weights.
+- **[How small can a classifier be?]({{< ref "/posts/how-small-can-a-classifier-be" >}})** The encoder side: from 17M to 150M parameters, how many labels each size needs, CPU or GPU. Quantization too, for the encoders and the 4B models alike, so the cost comparison is fair.
 - **[No labels, but an encoder anyway?]({{< ref "/posts/distilling-a-classifier" >}})** A large LLM labels the training set, then a small encoder is fine-tuned on its answers (a teacher and a student). How close does the student get, how many labels does it need, and what does it cost?
 
 ## Related reading
